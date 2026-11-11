@@ -1,6 +1,10 @@
-# PJR Team — Illustration Style Guide
+# PJR Team — Image Style Guide
 
-This document describes how the site illustrations were created so future images can be generated consistently.
+On-page images should be **real work photography** (phones/reviews, laptops/websites, staff training, dashboards on a screen, healthcare digital ops). Do not use clip-art, flat illustrations, 3D icon graphics, or luxury-hotel interiors.
+
+Keep tan `#D8D3CB`, black `#111111`, white, and banner slate-blue `#3E5C76` (sampled from the LinkedIn company-banner right panel). Mist `#BEC7D0` is a hairline/quiet accent only.
+
+The notes below describe the older illustration system, kept for OG/archive context. Prefer photographs for any new page image.
 
 ---
 

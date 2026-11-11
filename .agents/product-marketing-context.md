@@ -40,11 +40,12 @@ _(Add when researched.)_
 
 ## Brand colors (Tailwind `brand.*`)
 
-- **Black** `#111111` — type, header/nav, primary CTAs, chrome (`ink`, `black`, `accent`, `blue`)
-- **Black hover** `#2A2A2A` — slightly lighter black for pressed/hover buttons (`blueHover`)
+- **Black** `#111111` — type, header/nav (`ink`, `black`, `accent`)
+- **Banner blue** `#3E5C76` — sampled from the LinkedIn company-banner right panel; primary CTAs, proof bands, service rules, dashboard chrome (`blue`)
+- **Banner blue hover** `#324C62` — pressed/hover for blue buttons (`blueHover`); white text on both (WCAG AA)
 - **White** `#FFFFFF` — page canvas (`paper`)
 - **Warm stone / tan** `#D8D3CB` — section bands, chips, tinted surfaces (`tan`, `stone`)
-- **Mist** `#BEC7D0` — hairlines, secondary chips, footer links, cool accents (`blueMist`)
+- **Mist** `#BEC7D0` — hairlines, quiet chips, footer link rest state (`blueMist`)
 - **Slate** `#454545` — body copy on white/tan (`slate`)
 - **Putty taupe** `#E5E1DA` — quiet borders (`taupe`, legacy `rose`)
 - **Muted sage** `#C4C7B5` — retained as a secondary token (`sage`)
