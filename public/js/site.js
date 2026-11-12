@@ -21,21 +21,6 @@
     });
   }
 
-  var clientsLogos = document.getElementById("clients-logos");
-  var clientsTrack = clientsLogos
-    ? clientsLogos.closest(".clients-marquee-track")
-    : null;
-  if (clientsLogos && clientsTrack && !clientsTrack.querySelector("[data-clients-clone]")) {
-    var clientsClone = clientsLogos.cloneNode(true);
-    clientsClone.setAttribute("aria-hidden", "true");
-    clientsClone.setAttribute("data-clients-clone", "true");
-    clientsClone.removeAttribute("id");
-    clientsClone.querySelectorAll("img").forEach(function (img) {
-      img.alt = "";
-    });
-    clientsTrack.appendChild(clientsClone);
-  }
-
   var form = document.getElementById("contact-form");
   var formStatus = document.getElementById("form-status");
   var submitBtn = form ? form.querySelector('button[type="submit"]') : null;

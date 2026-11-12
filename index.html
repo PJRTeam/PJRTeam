@@ -145,47 +145,16 @@
       main section.census-proof-band {
         background-color: #3E5C76;
       }
-      @keyframes clients-scroll {
-        from {
-          transform: translateX(-50%);
-        }
-        to {
-          transform: translateX(0);
-        }
-      }
-      .clients-marquee-track {
-        animation: clients-scroll 60s linear infinite;
-      }
-      .clients-marquee:hover .clients-marquee-track {
-        animation-play-state: paused;
-      }
-      @media (prefers-reduced-motion: reduce) {
-        .clients-marquee-track {
-          animation: none;
-        }
-      }
       .client-logo {
         display: block;
-        height: 10.5rem;
+        height: 4.75rem;
         width: auto;
-        max-width: min(26rem, 48vw);
+        max-width: 100%;
         object-fit: contain;
-      }
-      .clients-marquee a {
-        display: flex;
-        align-items: center;
-        text-decoration: none;
       }
       @media (min-width: 640px) {
         .client-logo {
-          height: 12.5rem;
-          max-width: 30rem;
-        }
-      }
-      @media (min-width: 1024px) {
-        .client-logo {
-          height: 14.5rem;
-          max-width: 34rem;
+          height: 5.5rem;
         }
       }
     </style>
@@ -1094,51 +1063,51 @@
 
           <div id="clients" class="mt-16">
             <h3 class="text-center font-display text-xl font-semibold text-brand-ink">Clients we support</h3>
-            <div
-              class="clients-marquee relative mt-8 w-full overflow-x-auto overflow-y-hidden bg-white py-4 [-ms-overflow-style:none] [scrollbar-width:none] sm:overflow-x-hidden sm:py-6 [&::-webkit-scrollbar]:hidden"
-              aria-label="Healthcare client logos"
+            <ul
+              id="clients-logos"
+              class="mt-8 flex flex-wrap justify-center gap-4"
+              aria-label="Client logos"
             >
-              <div class="clients-marquee-track flex w-max items-center">
-                <ul id="clients-logos" class="flex items-center gap-16 px-6 sm:gap-24 sm:px-10">
-                <li class="flex shrink-0 items-center">
-                  <img
-                    src="public/clients/merlyn-medical.png"
-                    alt="Merlyn Medical"
-                    width="400"
-                    height="200"
-                    class="client-logo"
-                    loading="lazy"
-                    decoding="async"
-                  />
-                </li>
-                <li class="flex shrink-0 items-center">
-                  <img
-                    src="public/clients/allied-medical.png"
-                    alt="Allied Medical Products"
-                    width="400"
-                    height="200"
-                    class="client-logo"
-                    loading="lazy"
-                    decoding="async"
-                  />
-                </li>
-                <li class="flex shrink-0 items-center">
-                  <img
-                    src="public/clients/pacific-skilled-healthcare.png"
-                    alt="Pacific Skilled Healthcare"
-                    width="400"
-                    height="200"
-                    class="client-logo"
-                    loading="lazy"
-                    decoding="async"
-                  />
-                </li>
-                <li class="flex shrink-0 items-center">
-                  <a
-                    href="https://www.pacifichealthalliance.org"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
+              <li class="flex w-[calc(50%-0.5rem)] items-center justify-center rounded-2xl border border-brand-taupe/20 bg-white px-4 py-6 sm:w-[calc(33.333%-0.7rem)] lg:w-[calc(20%-0.8rem)]">
+                <img
+                  src="public/clients/merlyn-medical.png"
+                  alt="Merlyn Medical"
+                  width="400"
+                  height="200"
+                  class="client-logo"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </li>
+              <li class="flex w-[calc(50%-0.5rem)] items-center justify-center rounded-2xl border border-brand-taupe/20 bg-white px-4 py-6 sm:w-[calc(33.333%-0.7rem)] lg:w-[calc(20%-0.8rem)]">
+                <img
+                  src="public/clients/allied-medical.png"
+                  alt="Allied Medical Products"
+                  width="400"
+                  height="200"
+                  class="client-logo"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </li>
+              <li class="flex w-[calc(50%-0.5rem)] items-center justify-center rounded-2xl border border-brand-taupe/20 bg-white px-4 py-6 sm:w-[calc(33.333%-0.7rem)] lg:w-[calc(20%-0.8rem)]">
+                <img
+                  src="public/clients/pacific-skilled-healthcare.png"
+                  alt="Pacific Skilled Healthcare"
+                  width="400"
+                  height="200"
+                  class="client-logo"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </li>
+              <li class="flex w-[calc(50%-0.5rem)] items-center justify-center rounded-2xl border border-brand-taupe/20 bg-white px-4 py-6 sm:w-[calc(33.333%-0.7rem)] lg:w-[calc(20%-0.8rem)]">
+                <a
+                  href="https://www.pacifichealthalliance.org"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex items-center justify-center rounded-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue focus-visible:ring-offset-2"
+                >
                   <img
                     src="public/clients/pacific-health-alliance.png"
                     alt="Pacific Health Alliance"
@@ -1148,77 +1117,152 @@
                     loading="lazy"
                     decoding="async"
                   />
-                  </a>
-                </li>
-                <li class="flex shrink-0 items-center">
-                  <img
-                    src="public/clients/pearl-city-post-acute.png"
-                    alt="Pearl City Post Acute"
-                    width="400"
-                    height="200"
-                    class="client-logo"
-                    loading="lazy"
-                    decoding="async"
-                  />
-                </li>
-                <li class="flex shrink-0 items-center">
-                  <img
-                    src="public/clients/oahu-care-facility.png"
-                    alt="Oahu Care Facility"
-                    width="400"
-                    height="200"
-                    class="client-logo"
-                    loading="lazy"
-                    decoding="async"
-                  />
-                </li>
-                <li class="flex shrink-0 items-center">
-                  <img
-                    src="public/clients/kulana-malama.png"
-                    alt="Kulana Malama"
-                    width="400"
-                    height="200"
-                    class="client-logo"
-                    loading="lazy"
-                    decoding="async"
-                  />
-                </li>
-                <li class="flex shrink-0 items-center">
-                  <img
-                    src="public/clients/quality-improvement-consulting.png"
-                    alt="Quality Improvement Consulting"
-                    width="400"
-                    height="200"
-                    class="client-logo"
-                    loading="lazy"
-                    decoding="async"
-                  />
-                </li>
-                <li class="flex shrink-0 items-center">
-                  <img
-                    src="public/clients/taylered-therapy.png"
-                    alt="Taylered Therapy For You"
-                    width="400"
-                    height="200"
-                    class="client-logo"
-                    loading="lazy"
-                    decoding="async"
-                  />
-                </li>
-                <li class="flex shrink-0 items-center">
-                  <img
-                    src="public/clients/bluestone.png"
-                    alt="Bluestone"
-                    width="400"
-                    height="200"
-                    class="client-logo"
-                    loading="lazy"
-                    decoding="async"
-                  />
-                </li>
-                </ul>
-              </div>
-            </div>
+                </a>
+              </li>
+              <li class="flex w-[calc(50%-0.5rem)] items-center justify-center rounded-2xl border border-brand-taupe/20 bg-white px-4 py-6 sm:w-[calc(33.333%-0.7rem)] lg:w-[calc(20%-0.8rem)]">
+                <img
+                  src="public/clients/pearl-city-post-acute.png"
+                  alt="Pearl City Post Acute"
+                  width="400"
+                  height="200"
+                  class="client-logo"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </li>
+              <li class="flex w-[calc(50%-0.5rem)] items-center justify-center rounded-2xl border border-brand-taupe/20 bg-white px-4 py-6 sm:w-[calc(33.333%-0.7rem)] lg:w-[calc(20%-0.8rem)]">
+                <img
+                  src="public/clients/oahu-care-facility.png"
+                  alt="Oahu Care Facility"
+                  width="400"
+                  height="200"
+                  class="client-logo"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </li>
+              <li class="flex w-[calc(50%-0.5rem)] items-center justify-center rounded-2xl border border-brand-taupe/20 bg-white px-4 py-6 sm:w-[calc(33.333%-0.7rem)] lg:w-[calc(20%-0.8rem)]">
+                <img
+                  src="public/clients/kulana-malama.png"
+                  alt="Kulana Malama"
+                  width="400"
+                  height="200"
+                  class="client-logo"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </li>
+              <li class="flex w-[calc(50%-0.5rem)] items-center justify-center rounded-2xl border border-brand-taupe/20 bg-white px-4 py-6 sm:w-[calc(33.333%-0.7rem)] lg:w-[calc(20%-0.8rem)]">
+                <img
+                  src="public/clients/quality-improvement-consulting.png"
+                  alt="Quality Improvement Consulting"
+                  width="400"
+                  height="200"
+                  class="client-logo"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </li>
+              <li class="flex w-[calc(50%-0.5rem)] items-center justify-center rounded-2xl border border-brand-taupe/20 bg-white px-4 py-6 sm:w-[calc(33.333%-0.7rem)] lg:w-[calc(20%-0.8rem)]">
+                <img
+                  src="public/clients/taylered-therapy.png"
+                  alt="Taylered Therapy For You"
+                  width="400"
+                  height="200"
+                  class="client-logo"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </li>
+              <li class="flex w-[calc(50%-0.5rem)] items-center justify-center rounded-2xl border border-brand-taupe/20 bg-white px-4 py-6 sm:w-[calc(33.333%-0.7rem)] lg:w-[calc(20%-0.8rem)]">
+                <img
+                  src="public/clients/bluestone.png"
+                  alt="Bluestone"
+                  width="400"
+                  height="200"
+                  class="client-logo"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </li>
+              <li class="flex w-[calc(50%-0.5rem)] items-center justify-center rounded-2xl border border-brand-taupe/20 bg-white px-4 py-6 sm:w-[calc(33.333%-0.7rem)] lg:w-[calc(20%-0.8rem)]">
+                <img
+                  src="public/clients/you-are-seen.png"
+                  alt="You Are Seen"
+                  width="400"
+                  height="200"
+                  class="client-logo"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </li>
+              <li class="flex w-[calc(50%-0.5rem)] items-center justify-center rounded-2xl border border-brand-taupe/20 bg-white px-4 py-6 sm:w-[calc(33.333%-0.7rem)] lg:w-[calc(20%-0.8rem)]">
+                <img
+                  src="public/clients/alliance-security.png"
+                  alt="Alliance Security"
+                  width="400"
+                  height="200"
+                  class="client-logo"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </li>
+              <li class="flex w-[calc(50%-0.5rem)] items-center justify-center rounded-2xl border border-brand-taupe/20 bg-white px-4 py-6 sm:w-[calc(33.333%-0.7rem)] lg:w-[calc(20%-0.8rem)]">
+                <img
+                  src="public/clients/protech.png"
+                  alt="Protech"
+                  width="400"
+                  height="200"
+                  class="client-logo"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </li>
+              <li class="flex w-[calc(50%-0.5rem)] items-center justify-center rounded-2xl border border-brand-taupe/20 bg-white px-4 py-6 sm:w-[calc(33.333%-0.7rem)] lg:w-[calc(20%-0.8rem)]">
+                <img
+                  src="public/clients/it-vendor-club.png"
+                  alt="IT Vendor Club"
+                  width="400"
+                  height="200"
+                  class="client-logo"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </li>
+              <li class="flex w-[calc(50%-0.5rem)] items-center justify-center rounded-2xl border border-brand-taupe/20 bg-white px-4 py-6 sm:w-[calc(33.333%-0.7rem)] lg:w-[calc(20%-0.8rem)]">
+                <img
+                  src="public/clients/apex.png"
+                  alt="Apex Collaboration with Purpose"
+                  width="400"
+                  height="200"
+                  class="client-logo"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </li>
+              <li class="flex w-[calc(50%-0.5rem)] items-center justify-center rounded-2xl border border-brand-taupe/20 bg-white px-4 py-6 sm:w-[calc(33.333%-0.7rem)] lg:w-[calc(20%-0.8rem)]">
+                <img
+                  src="public/clients/hidden-foods-co.png"
+                  alt="Hidden Foods Co."
+                  width="400"
+                  height="200"
+                  class="client-logo"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </li>
+              <li class="flex w-[calc(50%-0.5rem)] items-center justify-center rounded-2xl border border-brand-taupe/20 bg-white px-4 py-6 sm:w-[calc(33.333%-0.7rem)] lg:w-[calc(20%-0.8rem)]">
+                <img
+                  src="public/clients/daco-construction.png"
+                  alt="DACO Construction"
+                  width="400"
+                  height="200"
+                  class="client-logo"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </li>
+            </ul>
           </div>
         </div>
       </section>
