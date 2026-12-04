@@ -298,22 +298,16 @@ span[class*="rounded-sm"][class*="border-brand-blueMist"] {
 main .text-flow .hero-kicker {
   align-self: flex-start;
   margin: 0;
-  max-width: 14em;
+  max-width: 100%;
   padding-bottom: 0.45rem;
   border-bottom: 3px solid #3e5c76;
   font-family: Fraunces, Georgia, serif;
-  font-size: 1.65rem;
+  font-size: clamp(1.05rem, 4.5vw, 2rem);
   font-weight: 600;
   letter-spacing: -0.02em;
   line-height: 1.15;
+  white-space: nowrap;
   color: #fff;
-}
-
-@media (min-width: 640px) {
-  .hero-kicker {
-    max-width: none;
-    font-size: 2rem;
-  }
 }
 
 .hero-stage--page {
