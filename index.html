@@ -213,7 +213,7 @@
             "url": "https://www.pjrteam.com/",
             "image": "https://www.pjrteam.com/public/og/og-home.jpg",
             "email": "ContactUs@pjrteam.com",
-            "description": "Digital governance, social management, reputation and risk, facility dashboards, websites, and technology oversight for healthcare organizations.",
+            "description": "Digital governance, social management, reputation and risk, facility dashboards, websites, production, and technology oversight for healthcare organizations.",
             "provider": { "@id": "https://www.pjrteam.com/#organization" },
             "areaServed": {
               "@type": "Country",
@@ -228,6 +228,7 @@
               "Reputation and risk management",
               "Facility dashboards and smart workflows",
               "Healthcare websites and digital foundations",
+              "Healthcare video production and photography",
               "Technology and security oversight",
               "Partnership and ongoing support"
             ],
@@ -265,6 +266,14 @@
                     "@type": "Service",
                     "name": "Websites & digital foundations",
                     "url": "https://www.pjrteam.com/services/websites-digital-foundations"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Production",
+                    "url": "https://www.pjrteam.com/services/production"
                   }
                 },
                 {
@@ -437,6 +446,10 @@
                   >Websites &amp; digital foundations</a>
                 <a
                   class="block px-4 py-2 text-sm text-brand-ink hover:bg-brand-mist focus:bg-brand-mist focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-brand-blue"
+                  href="/services/production"
+                  >Production</a>
+                <a
+                  class="block px-4 py-2 text-sm text-brand-ink hover:bg-brand-mist focus:bg-brand-mist focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-brand-blue"
                   href="/services/reputation-risk"
                   >Reputation &amp; risk</a>
                 <a
@@ -564,6 +577,10 @@
             class="cursor-pointer text-sm font-medium text-brand-ink transition-colors hover:text-brand-blue"
             href="/services/"
             >Services</a>
+          <a
+            class="cursor-pointer text-sm font-medium text-brand-ink transition-colors hover:text-brand-blue"
+            href="/services/production"
+            >Production</a>
           <a
             class="cursor-pointer text-sm font-medium text-brand-ink transition-colors hover:text-brand-blue"
             href="/services/facility-dashboards"
@@ -826,7 +843,7 @@
               What we take off your plate
             </h2>
             <p class="mt-5 max-w-[65ch] text-lg leading-relaxed text-brand-slate">
-              Six integrated practice areas — implemented as one coordinated program, not a patchwork
+              Seven integrated practice areas — implemented as one coordinated program, not a patchwork
               of one-offs.
             </p>
           </div>
@@ -852,6 +869,16 @@
                   A site that matches the care you deliver. New facility, new name, or long-overdue refresh
                   — we build websites that referral sources and families trust, with ownership and access
                   documented from day one.
+                </p>
+                <span class="service-col__more">Read more</span>
+              </a>
+            </li>
+            <li>
+              <a class="service-col" href="/services/production">
+                <h3>Production</h3>
+                <p class="service-col__name">Show families the care you give, on camera and compliant.</p>
+                <p class="service-col__blurb">
+                  We give skilled nursing and senior living teams a full production crew that knows how to film inside a care setting: respectfully, safely, and with every release in place.
                 </p>
                 <span class="service-col__more">Read more</span>
               </a>
@@ -1257,6 +1284,17 @@
                   decoding="async"
                 />
               </li>
+              <li class="flex w-[calc(50%-0.5rem)] items-center justify-center rounded-2xl border border-brand-taupe/20 bg-white px-4 py-6 sm:w-[calc(33.333%-0.7rem)] lg:w-[calc(20%-0.8rem)]">
+                <img
+                  src="public/clients/cargo-express-freight.png"
+                  alt="Cargo Express Freight"
+                  width="400"
+                  height="200"
+                  class="client-logo"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </li>
             </ul>
           </div>
         </div>
@@ -1454,6 +1492,7 @@
               data-formspree-endpoint="https://formspree.io/f/xpjrteam"
               novalidate
             >
+              <input type="hidden" name="formSource" value="home" />
               <div class="grid gap-4 sm:grid-cols-2">
                 <div>
                   <label for="firstName" class="block text-sm font-medium text-brand-ink"
