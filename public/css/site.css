@@ -319,6 +319,10 @@ main .text-flow .hero-kicker {
   padding-bottom: 4.5rem;
 }
 
+.hero-stage--production .hero-stage__media img {
+  object-position: 48% 42%;
+}
+
 .hero-stats {
   position: relative;
   z-index: 2;

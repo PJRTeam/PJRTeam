@@ -30,9 +30,9 @@
       content="We give skilled nursing and senior living teams a full production crew that knows how to film inside a care setting: respectfully, safely, and with every release in place."
     />
     <meta property="og:url" content="https://www.pjrteam.com/services/production" />
-    <meta property="og:image" content="https://www.pjrteam.com/public/production-interview.jpg" />
+    <meta property="og:image" content="https://www.pjrteam.com/public/production-set-hero.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://www.pjrteam.com/public/production-interview.jpg" />
+    <meta name="twitter:image" content="https://www.pjrteam.com/public/production-set-hero.jpg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -147,7 +147,7 @@
             "serviceType": ["Healthcare Video Production", "Healthcare Photography"],
             "description": "We give skilled nursing and senior living teams a full production crew that knows how to film inside a care setting: respectfully, safely, and with every release in place.",
             "url": "https://www.pjrteam.com/services/production",
-            "image": "https://www.pjrteam.com/public/production-interview.jpg",
+            "image": "https://www.pjrteam.com/public/production-set-hero.jpg",
             "provider": {
               "@type": "Organization",
               "name": "PJR Team",
@@ -189,7 +189,7 @@
         ]
       }
     </script>
-    <link rel="stylesheet" href="/public/css/site.css?v=mistbtn" />
+    <link rel="stylesheet" href="/public/css/site.css?v=prodset" />
   </head>
   <body class="min-h-screen bg-white">
     <a
@@ -488,44 +488,46 @@
     </header>
 
     <main id="main">
-      <section class="relative overflow-hidden bg-wash-hero" aria-labelledby="page-heading">
-        <figure class="bg-brand-ink">
+      <section
+        class="hero-stage hero-stage--page hero-stage--production"
+        aria-labelledby="page-heading"
+      >
+        <div class="hero-stage__media">
           <img
-            src="/public/production-interview.jpg"
+            src="/public/production-set-hero.jpg"
             alt="A healthcare administrator being interviewed on camera in a conference room, with studio lights, a boom microphone, and a camera operator."
             width="1280"
             height="720"
-            class="block h-[min(70vh,38rem)] w-full object-cover object-[center_40%]"
             fetchpriority="high"
             decoding="async"
           />
-        </figure>
-        <div class="mx-auto max-w-6xl px-4 pb-10 pt-10 sm:px-6 sm:pb-12 sm:pt-12 lg:px-8 lg:pb-14 lg:pt-14">
-          <p
-            class="mb-3 inline-flex items-center gap-2 rounded-sm border border-brand-blueMist/80 bg-brand-tan px-3 py-1 text-xs font-semibold uppercase tracking-wider text-brand-ink shadow-sm"
-          >
-            <span class="h-1.5 w-1.5 rounded-full bg-brand-blue" aria-hidden="true"></span>
-            Service area
-          </p>
+        </div>
+        <div class="hero-stage__shade" aria-hidden="true"></div>
+        <div
+          class="hero-stage__content text-flow mx-auto w-full max-w-6xl px-4 pt-8 sm:px-6 sm:pt-10 lg:px-8 lg:pt-12"
+        >
+          <p class="hero-kicker">Service area</p>
+          <div>
           <h1
             id="page-heading"
-            class="text-balance font-display text-4xl font-semibold leading-tight tracking-tight text-brand-ink sm:text-5xl"
+            class="text-balance max-w-3xl font-display text-4xl font-semibold leading-tight tracking-tight text-white sm:text-5xl"
           >
             Show families the care you give, on camera and compliant.
           </h1>
-          <p class="text-flow mt-4 max-w-2xl text-lg text-brand-slate">
+          <p class="mt-5 max-w-2xl text-lg leading-relaxed text-white/85 sm:text-xl">
             We give skilled nursing and senior living teams a full production crew that knows how to film inside a care setting: respectfully, safely, and with every release in place.
           </p>
-          <p class="mt-8 flex flex-wrap gap-4">
+          <div class="mt-8 flex flex-wrap items-center gap-4">
             <a
-              class="inline-flex cursor-pointer items-center justify-center rounded-full bg-brand-blue px-6 py-3 text-sm font-semibold text-white shadow-soft transition hover:bg-brand-blueHover focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue focus-visible:ring-offset-2"
+              class="inline-flex cursor-pointer items-center justify-center rounded-full bg-white px-6 py-3 text-sm font-semibold text-brand-blue shadow-soft transition hover:bg-brand-mist focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-brand-ink"
               href="#contact"
               >Schedule a facility shoot</a>
             <a
-              class="inline-flex items-center justify-center rounded-full border border-brand-taupe/40 bg-brand-paper px-6 py-3 text-sm font-semibold text-brand-ink transition hover:border-brand-blue hover:bg-brand-mist focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue"
+              class="inline-flex items-center justify-center rounded-full border border-white/40 bg-transparent px-6 py-3 text-sm font-semibold text-white transition hover:border-white hover:bg-white/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
               href="/services/"
               >All services</a>
-          </p>
+          </div>
+          </div>
         </div>
       </section>
 
