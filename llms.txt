@@ -15,6 +15,7 @@ PJR Team helps healthcare leaders control their digital front door: who has acce
 - [Reputation & risk](https://www.pjrteam.com/services/reputation-risk): Google reviews, online reputation, and risk response for SNF and senior living
 - [Facility Dashboards & Smart Workflows](https://www.pjrteam.com/services/facility-dashboards): A dedicated login for each facility, with its assets in one place, organized and available for use, plus AI-assisted review responses that are always approved by a PJR specialist and screened for HIPAA before they post.
 - [Websites & digital foundations](https://www.pjrteam.com/services/websites-digital-foundations): Healthcare website rebrands and digital foundations
+- [Production](https://www.pjrteam.com/services/production): Show families the care you give, on camera and compliant — facility video and photography with HIPAA-aware filming and signed releases
 - [Technology & security](https://www.pjrteam.com/services/technology-security): Technology oversight and security for healthcare digital presence
 - [Partnership & support](https://www.pjrteam.com/services/partnership-support): Ongoing digital partnership and support
 - [News & insights](https://www.pjrteam.com/news): CMS ratings, census, Google reputation, and digital governance guidance

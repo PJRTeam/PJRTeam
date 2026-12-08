@@ -19,16 +19,17 @@ _Use this file as the foundation for all marketing-skills workflows (see `produc
 
 - **One-liner:** Healthcare-focused technology and digital governance partner—structure, protection, partnership.
 - **Audience:** Healthcare leaders and marketing/operations teams managing websites, social, reviews, and digital risk.
-- **Proof points:** 20+ years in marketing; over 12 years in senior living / skilled nursing digital marketing; 600+ skilled nursing and senior living facilities supported in 10 years, and trained 200+ of them; 6 core service areas; ongoing support model.
+- **Proof points:** 20+ years in marketing; over 12 years in senior living / skilled nursing digital marketing; 600+ skilled nursing and senior living facilities supported in 10 years, and trained 200+ of them; 7 core service areas; ongoing support model.
 
-## Core services (six areas)
+## Core services (seven areas)
 
 1. Digital governance & social management  
 2. Rebrands, websites & digital foundations  
-3. Reputation & risk management  
-4. Facility Dashboards & Smart Workflows  
-5. Partnership & ongoing support  
-6. Technology & security oversight  
+3. Production (facility video & photography)  
+4. Reputation & risk management  
+5. Facility Dashboards & Smart Workflows  
+6. Partnership & ongoing support  
+7. Technology & security oversight  
 
 ## Voice & tone
 

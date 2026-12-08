@@ -26,6 +26,14 @@
   var submitBtn = form ? form.querySelector('button[type="submit"]') : null;
 
   if (form) {
+    var sourceField = form.querySelector('input[name="formSource"]');
+    if (sourceField) {
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var source = params.get("source");
+        if (source) sourceField.value = source;
+      } catch (err) {}
+    }
     form.addEventListener("submit", function (e) {
       e.preventDefault();
       var fd = new FormData(form);
@@ -79,6 +87,7 @@
           company: data.company,
           email: data.email,
           message: data.message,
+          formSource: String(fd.get("formSource") || "home").trim(),
           _subject: "Website inquiry from " + data.company,
           _replyto: data.email,
         }),
@@ -105,6 +114,87 @@
           if (submitBtn) {
             submitBtn.disabled = false;
             submitBtn.textContent = "Submit";
+          }
+        });
+    });
+  }
+
+  var productionForm = document.getElementById("production-form");
+  var productionStatus = document.getElementById("production-form-status");
+  var productionBtn = productionForm
+    ? productionForm.querySelector('button[type="submit"]')
+    : null;
+
+  if (productionForm) {
+    productionForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var fd = new FormData(productionForm);
+      var firstName = String(fd.get("firstName") || "").trim();
+      var company = String(fd.get("company") || "").trim();
+      var email = String(fd.get("email") || "").trim();
+
+      if (!firstName || !company || !email) {
+        if (productionStatus) {
+          productionStatus.textContent =
+            "Please complete first name, facility / organization, and email so we can respond.";
+          productionStatus.classList.remove("hidden", "text-brand-ink");
+          productionStatus.classList.add("text-red-800");
+        }
+        return;
+      }
+
+      var endpoint =
+        productionForm.getAttribute("data-formspree-endpoint") ||
+        productionForm.getAttribute("action") ||
+        "";
+
+      if (!endpoint || endpoint.indexOf("xpjrteam") !== -1) {
+        if (productionStatus) {
+          productionStatus.textContent =
+            "Form is not configured yet. Email us at ContactUs@pjrteam.com and we'll respond within one business day.";
+          productionStatus.classList.remove("hidden", "text-brand-ink");
+          productionStatus.classList.add("text-red-800");
+        }
+        return;
+      }
+
+      fd.set("_subject", "Facility shoot request from " + company);
+      fd.set("_replyto", email);
+
+      if (productionBtn) {
+        productionBtn.disabled = true;
+        productionBtn.textContent = "Sending…";
+      }
+
+      fetch(endpoint, {
+        method: "POST",
+        body: fd,
+        headers: { Accept: "application/json" },
+      })
+        .then(function (res) {
+          if (!res.ok) throw new Error("submit failed");
+          productionForm.reset();
+          var hiddenSource = productionForm.querySelector('input[name="formSource"]');
+          if (hiddenSource) hiddenSource.value = "production";
+          if (productionStatus) {
+            productionStatus.textContent =
+              "Thank you — we received your request and will reply within one business day.";
+            productionStatus.classList.remove("hidden", "text-red-800");
+            productionStatus.classList.add("text-brand-ink");
+          }
+        })
+        .catch(function () {
+          if (productionStatus) {
+            productionStatus.textContent =
+              "Something went wrong. Please email ContactUs@pjrteam.com directly.";
+            productionStatus.classList.remove("hidden", "text-brand-ink");
+            productionStatus.classList.add("text-red-800");
+          }
+        })
+        .finally(function () {
+          if (productionBtn) {
+            productionBtn.disabled = false;
+            productionBtn.textContent = "Schedule a facility shoot";
           }
         });
     });
