@@ -570,6 +570,17 @@ footer.bg-brand-navy {
   text-decoration: underline;
 }
 
+.service-col__photo {
+  display: block;
+  width: calc(100% + 2.6rem);
+  max-width: none;
+  height: 10.5rem;
+  margin: -1.25rem -1.3rem 0.95rem;
+  object-fit: cover;
+  object-position: center 40%;
+  background: var(--pjr-tan, #ece8e2);
+}
+
 @media (min-width: 640px) {
   .services-stat {
     gap: 2rem;
