@@ -2,6 +2,42 @@
   var yearEl = document.getElementById("year");
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
+  var marquee = document.querySelector("[data-client-marquee]");
+  var track = document.getElementById("clients-logos");
+  if (marquee && track) {
+    var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    var cloned = false;
+    var cloneLogos = function () {
+      if (cloned) return;
+      var originals = Array.prototype.slice.call(track.children);
+      originals.forEach(function (item) {
+        var copy = item.cloneNode(true);
+        copy.setAttribute("aria-hidden", "true");
+        copy.querySelectorAll("a, button").forEach(function (el) {
+          el.setAttribute("tabindex", "-1");
+          el.setAttribute("aria-hidden", "true");
+        });
+        copy.querySelectorAll("img").forEach(function (img) {
+          img.setAttribute("alt", "");
+        });
+        track.appendChild(copy);
+      });
+      cloned = true;
+    };
+    var syncMarquee = function () {
+      if (reduceMotion.matches) {
+        marquee.classList.remove("is-animated");
+        return;
+      }
+      cloneLogos();
+      marquee.classList.add("is-animated");
+    };
+    syncMarquee();
+    if (typeof reduceMotion.addEventListener === "function") {
+      reduceMotion.addEventListener("change", syncMarquee);
+    }
+  }
+
   var toggle = document.querySelector("[data-nav-toggle]");
   var panel = document.getElementById("mobile-panel");
   if (toggle && panel) {
